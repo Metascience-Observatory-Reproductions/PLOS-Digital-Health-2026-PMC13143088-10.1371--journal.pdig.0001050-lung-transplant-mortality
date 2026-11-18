@@ -12,6 +12,10 @@
 
 Tran-Dinh A, Atchade E, Tanaka S, Lortat-Jacob B, Castier Y, Mal H, Messika J, Mordant P, Montravers P, Morilla I. "Early identification of high-risk individuals for mortality after lung transplantation: A retrospective cohort study with topological feature engineering". *PLOS Digital Health* 5(5): e0001050 (2026). DOI [10.1371/journal.pdig.0001050](https://doi.org/10.1371/journal.pdig.0001050); [Europe PMC PMC13143088](https://europepmc.org/article/PMC/PMC13143088).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 - **S1 Table** (`pdig.0001050.s011.csv`, here `PLOS-Digital-Health-2026-PMC13143088-10.1371--journal.pdig.0001050-lung-transplant-mortality.csv`): one row per patient (P0001–P0252), 36 clinical variables plus `mortality_y1`. Caption: "Patient Cohort Description. This table offers a comprehensive description of the patient cohort." Results: "encapsulates five years of retrospective information on 252 lung transplant patients" and "Detailed pre-, intra-, and post-operative characteristics are presented in S1 Table." Methods: "Data were prospectively collected from electronic medical records and entered into a standardised database."
@@ -203,7 +207,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "This study was supported by the National Research Association (Agence Nationale de la Recherche, ANR) under grant number Inflamex renewal 10-LABX-0017 (to IM); by the Consejería de Universidades, Ciencias y Desarrollo, fondos FEDER de la Junta de Andalucía under grant number ProyExec_0499 (to IM); and by Institute Mutualiste Montsouris funding (APC fees) (to AT). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
